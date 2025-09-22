@@ -1,0 +1,57 @@
+[
+    {
+        "Id": 1,
+        "Name": "Aniket Bhosale1",
+        "Email": "aniketbhosale1@gmail.com",
+        "Phone": "1234567891",
+        "Address": {
+            "StreetName": "ABC",
+            "Area": "XYZ",
+            "City": "Pune"
+        }
+    },
+    {
+        "Id": 2,
+        "Name": "Aniket Bhosale2",
+        "Email": "aniketbhosale2@gmail.com",
+        "Phone": "1234567892",
+        "Address": {
+            "StreetName": "ABC",
+            "Area": "XYZ",
+            "City": "Pune"
+        }
+    },
+    {
+        "Id": 3,
+        "Name": "Aniket Bhosale3",
+        "Email": "aniketbhosale3@gmail.com",
+        "Phone": "1234567893",
+        "Address": {
+            "StreetName": "ABC",
+            "Area": "XYZ",
+            "City": "Pune"
+        }
+    },
+    {
+        "Id": 4,
+        "Name": "Aniket Bhosale4",
+        "Email": "aniketbhosale4@gmail.com",
+        "Phone": "1234567894",
+        "Address": {
+            "StreetName": "ABC",
+            "Area": "XYZ",
+            "City": "Pune"
+        }
+    },
+    {
+        "Id": 5,
+        "Name": "Aniket Bhosale5W",
+        "Email": "aniketbhosale5@gmail.com",
+        "Phone": "1234567895",
+        "Address": {
+            "StreetName": "ABC",
+            "Area": "XYZ",
+            "City": "Pune"
+        }
+    }
+]
